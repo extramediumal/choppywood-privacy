@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Choppy Wood — Privacy Policy</title>
+  <style>
+    :root { --bg:#1a2238; --panel:#222c46; --text:#e6ecf5; --dim:#9fb0c2; --accent:#ffb36a; --line:#34406090; }
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+           background: var(--bg); color: var(--text); line-height: 1.65; margin: 0; padding: 32px 18px 80px; }
+    main { max-width: 760px; margin: 0 auto; }
+    h1 { font-size: 1.9rem; margin: 0 0 4px; }
+    h2 { color: var(--accent); margin-top: 34px; font-size: 1.2rem; }
+    h3 { color: var(--dim); margin-top: 22px; font-size: 1rem; }
+    .updated { color: var(--dim); font-size: 0.9rem; margin-bottom: 24px; }
+    a { color: var(--accent); }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.95rem; }
+    th, td { text-align: left; padding: 8px 10px; border: 1px solid var(--line); vertical-align: top; }
+    th { background: var(--panel); color: var(--accent); }
+    code { background: var(--panel); padding: 2px 7px; border-radius: 4px; }
+    .lede { color: var(--dim); }
+    footer { color: var(--dim); font-size: 0.85rem; margin-top: 48px; border-top: 1px solid var(--line); padding-top: 16px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Choppy Wood — Privacy Policy</h1>
+  <p class="updated"><strong>Last updated:</strong> June 15, 2026</p>
+
+  <p class="lede">Choppy Wood ("the game", "we", "us") is a one-tap arcade game. This policy explains, in plain
+  language, what data the game handles and why. We collect as little as possible: no accounts, no ads, no
+  tracking, no third-party analytics.</p>
+
+  <h2>The short version</h2>
+  <ul>
+    <li>The game works fully offline. You do <strong>not</strong> need an account to play.</li>
+    <li>We do <strong>not</strong> show ads, and we do <strong>not</strong> use any advertising, attribution, or third-party analytics SDKs.</li>
+    <li>We do <strong>not</strong> track you across other apps or websites.</li>
+    <li>We do <strong>not</strong> collect your name, email, contacts, location, photos, or any device hardware identifier (no IDFA, no advertising ID).</li>
+    <li>The <strong>only</strong> data that ever leaves your device is what you send to our global leaderboard: a random ID we generate, the 3-letter initials you choose, and your score. That's it.</li>
+  </ul>
+
+  <h2>What we store on your device</h2>
+  <p>The game saves a few small values locally on your device (via the standard browser/WebView storage the game
+  runs in) so your experience persists between sessions:</p>
+  <ul>
+    <li>Your <strong>best score</strong> and game settings.</li>
+    <li>Whether you've seen the intro.</li>
+    <li>A <strong>random install ID</strong> (a UUID we generate on the device — see below).</li>
+    <li>Your chosen <strong>3-letter initials</strong> for the leaderboard.</li>
+    <li>A small queue of an unsent leaderboard score, if you went offline mid-submit.</li>
+  </ul>
+  <p>This data stays on your device. Clearing the app's data (or uninstalling) removes it.</p>
+
+  <h2>What we send to the leaderboard</h2>
+  <p>Choppy Wood has an optional <strong>global high-score leaderboard</strong>. When you submit a score, the game
+  sends the following to our leaderboard backend (hosted on Supabase, a third-party database provider, on
+  infrastructure in the US/EU):</p>
+  <table>
+    <tr><th>Data</th><th>Why</th><th>Notes</th></tr>
+    <tr><td><strong>Random install ID (UUID)</strong></td><td>To recognize your own row so a new best replaces your previous one (not 100 duplicate rows).</td><td>Generated randomly on your device. It is <strong>not</strong> a hardware ID, <strong>not</strong> linked to your identity, and is never used for advertising or cross-app tracking.</td></tr>
+    <tr><td><strong>3-letter initials</strong></td><td>Shown next to your score on the public leaderboard.</td><td>You choose these. They are visible to other players.</td></tr>
+    <tr><td><strong>Score</strong></td><td>To rank you on the leaderboard.</td><td>A plain number.</td></tr>
+    <tr><td><strong>Run length (seconds)</strong></td><td>A server-side anti-cheat plausibility check only.</td><td>Not displayed.</td></tr>
+  </table>
+  <p>We do <strong>not</strong> send any other data with a score. There is no account, login, email, or password anywhere in the game.</p>
+
+  <h3>Leaderboard initials are public and moderated</h3>
+  <p>The 3-letter initials you pick are <strong>shown to other players</strong>. To keep the leaderboard
+  family-friendly, the server enforces a 3-character limit and rejects a blocklist of offensive combinations.
+  Please don't try to enter anything you wouldn't want a child to see — it will likely be rejected, and we may
+  remove entries that slip through.</p>
+
+  <h2>Data sharing</h2>
+  <p>We do not sell, rent, or share your data with anyone for advertising or marketing. The leaderboard data above
+  is processed only by our database provider (Supabase) acting on our behalf to operate the leaderboard feature.
+  We use no ad networks and no analytics providers.</p>
+
+  <h2>Children's privacy</h2>
+  <p>Choppy Wood is suitable for all ages and contains only mild cartoon imagery. We do not knowingly collect any
+  personal information from children. The game has no chat, no messaging, no profiles, no photos, and no way to
+  contact other players. The only user-entered content is 3 initials, which are moderated as described above.</p>
+
+  <h2>Security</h2>
+  <p>The leaderboard connection is encrypted in transit (HTTPS/TLS). The random install ID is the only identifier
+  involved, and it cannot be tied back to you.</p>
+
+  <h2>Your choices and deleting your data</h2>
+  <ul>
+    <li><strong>Don't want to be on the leaderboard?</strong> Simply don't submit a score — the game is fully playable without it.</li>
+    <li><strong>Want your leaderboard entry removed?</strong> Email us (see below) and we'll delete the row associated with your device. Because the row is keyed only by a random ID and 3 initials, please include the initials and approximate score so we can find it.</li>
+    <li><strong>Local data</strong> is cleared by clearing the app's storage or uninstalling.</li>
+  </ul>
+
+  <h2>Changes to this policy</h2>
+  <p>If we change how the game handles data, we'll update this page and the "Last updated" date above.</p>
+
+  <h2>Contact</h2>
+  <p>Questions or a deletion request? Email <a href="mailto:alharris603@gmail.com">alharris603@gmail.com</a>.
+  To request deletion of your leaderboard entry, include the 3-letter initials and approximate score you submitted,
+  and we'll remove the row.</p>
+
+  <footer>Choppy Wood · com.choppywood.game</footer>
+</main>
+</body>
+</html>
